@@ -1,0 +1,146 @@
+.nav{
+  position:sticky;
+  top:0;
+  z-index:40;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:10px 18px;
+  background:rgba(5,0,20,0.96);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  box-shadow:0 6px 18px rgba(0,0,0,0.65);
+}
+
+.nav-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.icon-button{
+  border:none;
+  outline:none;
+  padding:6px 9px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.06);
+  color:#fdf5ff;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+}
+.icon-button:hover{
+  background:rgba(255,255,255,0.12);
+}
+
+.logo{
+  font-weight:800;
+  font-size:20px;
+  display:flex;
+  align-items:center;
+  letter-spacing:0.5px;
+}
+.logo-main{
+  padding:4px 7px;
+  border-radius:4px 0 0 4px;
+  background:#111;
+}
+.logo-accent{
+  padding:4px 7px;
+  border-radius:0 4px 4px 0;
+  background:#ff9900;
+  color:#000;
+}
+
+.nav-center{
+  flex:1;
+  max-width:600px;
+}
+
+.search-bar{
+  display:flex;
+  align-items:center;
+  gap:0;
+  background:rgba(10,10,25,0.95);
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,0.15);
+  overflow:hidden;
+}
+.search-bar input{
+  flex:1;
+  border:none;
+  outline:none;
+  padding:8px 14px;
+  background:transparent;
+  color:#fefbff;
+  font-size:14px;
+}
+.search-bar button{
+  border:none;
+  outline:none;
+  padding:8px 14px;
+  background:#ff9900;
+  color:#000;
+  cursor:pointer;
+  font-weight:600;
+  font-size:14px;
+}
+.search-bar button:hover{
+  filter:brightness(1.05);
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.nav-link{
+  font-size:13px;
+  opacity:0.85;
+}
+.nav-link:hover{
+  opacity:1;
+}
+
+.nav-button{
+  font-size:13px;
+  padding:7px 14px;
+  border-radius:999px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+  background:linear-gradient(45deg, #ff9900, #ff4f5a);
+  color:#000;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.nav-button-outline{
+  background:transparent;
+  color:#ff9900;
+  border:1px solid #ff9900;
+}
+.nav-button-outline:hover{
+  background:#ff9900;
+  color:#000;
+}
+
+.nav-lang-toggle{
+  font-size:12px;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,0.25);
+  background:transparent;
+  color:#f5e6ff;
+  cursor:pointer;
+}
+.nav-lang-toggle:hover{
+  background:rgba(255,255,255,0.1);
+}
